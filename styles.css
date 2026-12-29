@@ -87,32 +87,28 @@ header h1 {
     color: #667eea;
 }
 
-/* Benefits Section */
-.benefits {
+.feature-card p {
+    color: #666;
+}
+
+/* Personalized Recommendations */
+.personalized {
     background-color: #fff;
     padding: 4rem 0;
     text-align: center;
 }
 
-.benefits h2 {
+.personalized h2 {
     margin-bottom: 2rem;
     font-size: 2rem;
+    color: #333;
 }
 
-.benefits ul {
-    list-style-type: none;
+.personalized p {
     max-width: 800px;
-    margin: 0 auto;
-}
-
-.benefits li {
-    background: #f8f9fa;
-    margin: 0.5rem 0;
-    padding: 1rem;
-    border-radius: 5px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    margin: 0 auto 2rem;
+    font-size: 1.2rem;
+    color: #666;
 }
 
 /* Signup Section */
