@@ -1,7 +1,15 @@
 # Mindfulness App Prototype
 
-A prototype for a mindfulness and meditation application with personalized recommendations.
+A mobile application prototype for tracking meditation sessions and providing personalized mindfulness recommendations.
 
-## Update for 2026-12-30 Build Cycle
+## Features
+- Meditation session tracking
+- Personalized recommendations based on usage patterns
+- Progress visualization
+- Goal setting and achievement tracking
+- Enhanced meditation tracking features and improved UI elements
 
-This update includes enhancements to the meditation tracking features and improved user interface elements.
+## Technology Stack
+- React Native for cross-platform compatibility
+- Firebase for backend services
+- D3.js for data visualization
